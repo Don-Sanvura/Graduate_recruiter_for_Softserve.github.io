@@ -10,6 +10,13 @@ The project explores how a clear user interface, structured data and a maintaina
 
 ---
 
+
+## Functional requirements
+
+The project has a dedicated [Functional Requirements Specification](docs/FUNCTIONAL_REQUIREMENTS.md) covering existing graduate CRUD capabilities and the proposed next stages: secure accounts and permissions, graduate profiles, opportunities, applications, recruiter workflows, reporting, validation, business rules, acceptance criteria, risks and a phased delivery plan.
+
+**Implementation status:** the specification clearly separates functionality described as currently implemented from proposed features. Proposed requirements are not claims that those features already exist.
+
 ## The idea behind the project
 
 Graduate recruitment involves more than receiving applications. Teams need reliable information about candidates and a practical way to review and maintain it.
